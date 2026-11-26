@@ -1,0 +1,32 @@
+
+# Configuración y contraseñas
+.env
+.env.*
+config/database.local.php
+
+# Dependencias
+/vendor/
+/node_modules/
+
+# Archivos temporales
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Copias de seguridad
+*.sql
+*.zip
+*.bak
+
+# Archivos locales de desarrollo
+.idea/
+.vscode/
+
+# Archivos privados de AlquilerApp
+/config/db.php
+/backups/
+/database/
+/sql/seed_admin.php
+/test_db.php
+!/sql/schema.sql
